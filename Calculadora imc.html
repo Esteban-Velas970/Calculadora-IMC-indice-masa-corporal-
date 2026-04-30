@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    
+ <div class=" bg-gray-500 background-cover min-h-screen flex items-center justify-center">
+<div class="bg-opacity-75 p-10 rounded-lg shadow-lg">
+     <h1 class=" bg-gray-500 mb-10 rounded-full text-white font-bold flex items-center justify content">IMC CALCULATOR</h1>
+
+        <input type="text" placeholder="introduce tu nombre" class="mb-4 p-2 rounded border border-gray-300" id="nombre">
+        <input type="text" placeholder="introduce tu edad" class="mb-4 p-2 rounded border border-gray-300" id="edad">
+        <input type="text" placeholder="introduce tu altura in cm" class="mb-4 p-2 rounded border border-gray-300"id=altura>
+        <input type="text" placeholder="introduce tu peso in kg" class="mb-4 p-2 rounded border border-gray-300"id=peso>
+    
+    <input type="text" placeholder="Resultado" class="mb-4 p-2 rounded border border-gray-300" readonly id="resultado">
+    <div class="mb-4 border-gray-300" id="resultado1"></div>
+    <button class="bg-blue-500 text-white px-2 py-2 rounded hover:bg-blue-600" id="calcular">Calcular</button>
+
+
+ </div>
+    <script src="Funcionalidades.js"></script>
+
+</body>
+</html>
